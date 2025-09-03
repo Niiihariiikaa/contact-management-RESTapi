@@ -3,7 +3,7 @@
 
 # Contact Management REST API
 
-A **backend-only REST API** built with **Node.js, Express, and MongoDB** that provides secure user authentication and full CRUD operations for managing contacts. The project demonstrates best practices for structuring APIs, handling authentication with **JWT**, hashing passwords with **bcryptjs**, and protecting routes with middleware.
+**REST API** built with **Node.js, Express, and MongoDB** that provides secure user authentication and full CRUD operations for managing contacts. The project demonstrates best practices for structuring APIs, handling authentication with **JWT**, hashing passwords with **bcryptjs**, and protecting routes with middleware.
 
 ---
 
